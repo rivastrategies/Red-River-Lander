@@ -2,14 +2,6 @@
 <html lang="en">
 
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SX147Z4PL2"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-SX147Z4PL2');
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Red River Restaurants | Texas BBQ, Tex-Mex &amp; Catering</title>
@@ -18,6 +10,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Oswald:wght@400;700&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="/site.css">
     <style>
         body {
             font-family: 'Montserrat', sans-serif;
@@ -160,6 +153,7 @@
 </head>
 
 <body class="bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen">
+    <a class="skip-link" href="#main-content">Skip To Main Content</a>
     <div class="min-h-screen flex flex-col w-full">
         <!-- Top Header Section - Red -->
         <header
@@ -177,8 +171,8 @@
         </header>
 
         <!-- Logos Selection Section - Modern Cards -->
-        <main class="flex-grow bg-gradient-to-br from-white via-gray-50 to-gray-100 w-full relative">
-            <div class="flex items-center justify-center px-2 sm:px-4 md:px-8 lg:px-16 xl:px-20 py-2 sm:py-4 md:py-12 lg:py-16 xl:py-20 relative z-10">
+        <main id="main-content" tabindex="-1" class="flex-grow bg-gradient-to-br from-white via-gray-50 to-gray-100 w-full relative">
+            <nav aria-label="Restaurants" class="flex items-center justify-center px-2 sm:px-4 md:px-8 lg:px-16 xl:px-20 py-2 sm:py-4 md:py-12 lg:py-16 xl:py-20 relative z-10">
                 <div class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 items-stretch justify-items-center gap-3 sm:gap-4 md:gap-6 lg:gap-10 xl:gap-12 px-1 sm:px-2">
 
                     <!-- Logo 1: LC BBQ and Grill (League City Barbecue) -->
@@ -246,24 +240,27 @@
                     <div class="w-full flex justify-center float-animation-delayed-2">
                         <a href="https://1822kitchenandbar.com/" target="_blank" rel="noopener" class="logo-card flex flex-col items-center p-4 md:p-6 lg:p-8 xl:p-10 rounded-2xl bg-white/70 backdrop-blur-sm shadow-lg hover:shadow-2xl relative group h-full w-full">
                             <div class="logo-glow absolute inset-0 bg-gradient-to-r from-[#D9824B]/20 to-[#0D1B3D]/20 rounded-2xl blur-xl"></div>
-                            <span class="absolute -top-2 left-1/2 -translate-x-1/2 z-20 bg-[#D9824B] text-white text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.14em] px-2 py-1 rounded-full shadow-md">Coming Soon</span>
+                            <span class="absolute -top-2 left-1/2 -translate-x-1/2 z-20 bg-[#9C5C34] text-white text-[9px] sm:text-[10px] font-bold uppercase tracking-[0.14em] px-2 py-1 rounded-full shadow-md">Coming Soon</span>
                             <img src="images/1822-logo.png" alt="1822 Kitchen &amp; Bar"
                                 class="w-40 h-40 sm:w-48 sm:h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 xl:w-full xl:h-auto object-contain relative z-10 drop-shadow-md">
                             <p class="mt-1 md:mt-2 text-[11px] sm:text-xs md:text-sm font-bold text-[#0D1B3D] uppercase tracking-[0.18em] relative z-10">Coming Soon</p>
                         </a>
                     </div>
                 </div>
-            </div>
+            </nav>
         </main>
 
         <!-- Footer -->
-        <footer class="bg-[#c8151c] w-full flex-shrink-0 h-12 md:h-16 flex items-center justify-center px-4">
-            <a href="/privacy-policy/" class="text-white text-sm md:text-base font-semibold underline underline-offset-4 hover:text-gray-100 focus:outline-none focus:ring-2 focus:ring-white rounded-sm">
-                Privacy Policy
-            </a>
+        <footer class="bg-[#c8151c] w-full flex-shrink-0 min-h-12 md:min-h-16 flex items-center justify-center px-4 py-2">
+            <nav aria-label="Legal" class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+                <a href="/privacy-policy/" class="text-white text-sm md:text-base font-semibold underline underline-offset-4 hover:text-gray-100 rounded-sm py-1">Privacy Policy</a>
+                <a href="/terms/" class="text-white text-sm md:text-base font-semibold underline underline-offset-4 hover:text-gray-100 rounded-sm py-1">Terms Of Service</a>
+                <a href="/accessibility/" class="text-white text-sm md:text-base font-semibold underline underline-offset-4 hover:text-gray-100 rounded-sm py-1">Accessibility Statement</a>
+                <button type="button" data-cookie-settings class="text-white text-sm md:text-base font-semibold underline underline-offset-4 hover:text-gray-100 bg-transparent border-0 cursor-pointer font-[inherit] rounded-sm py-1 px-1 min-h-6">Cookie Settings</button>
+            </nav>
         </footer>
     </div>
-    <script defer src="analytics-events.js"></script>
+    <script src="/consent.js"></script>
 </body>
 
 </html>
