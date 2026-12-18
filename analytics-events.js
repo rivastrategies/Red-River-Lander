@@ -19,17 +19,19 @@
     return '';
   }
 
+  function trackingAllowed() {
+    return window.__rrAnalyticsAllowed === true &&
+      navigator.globalPrivacyControl !== true &&
+      typeof window.gtag === 'function';
+  }
+
   function trackEvent(name, params) {
+    if (!trackingAllowed()) return;
     var clean = { brand: 'red_river_restaurants' };
     if (params && typeof params.location_id === 'string') {
       clean.location_id = params.location_id.slice(0, 80);
     }
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', name, clean);
-    } else {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push(Object.assign({ event: name }, clean));
-    }
+    window.gtag('event', name, clean);
   }
 
   document.addEventListener('click', function (event) {
